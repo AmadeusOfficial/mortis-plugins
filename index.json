@@ -1,6 +1,6 @@
 {
-  "schema": 1,
-  "updated_at": "2026-12-25T06:14:22Z",
+  "schema": 2,
+  "updated_at": "2026-12-25T07:39:13Z",
   "plugins": [
     {
       "id": "mortis_official.galgame",
@@ -28,5 +28,6 @@
       "sha256": "cda605a0a5a1fc1e6a221b728155830738b94ca0b187da785db989f8298f3582",
       "changelog": "从主仓库迁出为官方插件包"
     }
-  ]
+  ],
+  "community_sources": []
 }
