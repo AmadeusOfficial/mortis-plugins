@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-25T06:14:22Z",
+  "plugins": [
+    {
+      "id": "mortis_official.galgame",
+      "name": "Galgame",
+      "summary": "Galgame 数据类型、Bangumi/VNDB/月幕/CnGal 元数据来源与游戏启动器",
+      "author": "Mortis Official",
+      "version": "0.1.0",
+      "api_version": 1,
+      "min_mortis_version": null,
+      "official": true,
+      "download": "dist/mortis_official.galgame-0.1.0.zip",
+      "sha256": "81a7d27f62f282095615ff8c7efed086b1dec3da4d7c37025ba3678625f1b9dd",
+      "changelog": "从主仓库迁出为官方插件包"
+    },
+    {
+      "id": "mortis_official.system_player",
+      "name": "系统默认播放器",
+      "summary": "用系统默认程序打开视频文件",
+      "author": "Mortis Official",
+      "version": "0.1.0",
+      "api_version": 1,
+      "min_mortis_version": null,
+      "official": true,
+      "download": "dist/mortis_official.system_player-0.1.0.zip",
+      "sha256": "cda605a0a5a1fc1e6a221b728155830738b94ca0b187da785db989f8298f3582",
+      "changelog": "从主仓库迁出为官方插件包"
+    }
+  ]
+}
